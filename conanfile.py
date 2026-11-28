@@ -23,6 +23,7 @@ class MbedtlsConan(ConanFile):
         cmake.definitions["ENABLE_PROGRAMS"] = "OFF"
         cmake.definitions["ENABLE_TESTING"] = "OFF"
         cmake.definitions["MBEDTLS_FATAL_WARNINGS"] = "OFF"
+        cmake.definitions["CMAKE_POSITION_INDEPENDENT_CODE"] = "ON"
         cmake.configure(source_folder=".")
         cmake.build()
         cmake.install()
