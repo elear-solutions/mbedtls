@@ -6,7 +6,7 @@ class MbedtlsConan(ConanFile):
     version = "0.0.1"
     license = "Apache-2.0"
     url = "https://github.com/elear-solutions/mbedtls"
-    description = "Mbed TLS packaged for coco (upstream CMake and default config)"
+    description = "Mbed TLS packaged for coco (upstream CMake; default config plus RFC 8449 record_size_limit)"
     settings = "os", "compiler", "build_type", "arch"
     options = {
         "shared": [True, False],
